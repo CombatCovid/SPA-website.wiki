@@ -7,5 +7,5 @@
     - Make a folder with images called `img`
     - Make a folder with the language you want to document. `docs\ES\`
     - Inside the language folder start documenting in your own language using markdown. 
-    - Organize the mardkown from `.docs\EN\`01-Title.md` onwards. Example: `docs\EN\01-Getting-Started.md`, `docs\EN\02-Bill-of-Materials`, etc.
+    - Organize the mardkown from `.docs\EN\01-Title.md` onwards. Example: `docs\EN\01-Getting-Started.md`, `docs\EN\02-Bill-of-Materials`, etc.
 - Upload it in this organization or point us to the repo where you made it so that we can fork it.

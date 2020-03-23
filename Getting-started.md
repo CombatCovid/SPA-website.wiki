@@ -8,4 +8,4 @@
     - Make a folder with the language you want to document.
     - Inside the language folder start documenting in your own language using markdown. 
     - Organize the mardkown from `01-Title.md` onwards. Example: `01-Getting-Started.md`, `02-Bill-of-Materials`, etc.
-- Upload it in this organization
+- Upload it in this organization or point us to the repo where you made it so that we can fork it.

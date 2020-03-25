@@ -15,7 +15,7 @@ If this part becomes difficult ask for help here in the [`#how-to-document-desig
 
 # Pasos para comenzar a documentar el equipo / diseño que encontró y eligió
 [Vea este ejemplo de documentación](https://github.com/CombatCovid/medical-shields-for-3d-printing). Puede tambien descargar este ejemplo.
-1. Descargue o clone esta [*plantilla*](https://github.com/CombatCovid/doc-template) para comenzar a documentar fácilmente
+1. Descargue o clone esta [**plantilla**](https://github.com/CombatCovid/doc-template) para comenzar a documentar fácilmente
 2. Complete los archivos de origen como STLS, CAD, etc. dentro
 
 3. Utilice esta plantilla para crear documentación de nuevos diseños.
